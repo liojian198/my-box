@@ -1,0 +1,32 @@
+{
+  "stage": "nfr-design",
+  "unit": "u1-metrics",
+  "upstream_ids": [
+    "NFR4.1",
+    "NFR4.2",
+    "NFR4.3",
+    "NFR4.4"
+  ],
+  "coverage": [
+    {
+      "id": "NFR4.1",
+      "status": "OK",
+      "target": "security-design.md > 权限边界（NFR4.1）"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "OK",
+      "target": "security-design.md > 输出与诊断（NFR4.2）"
+    },
+    {
+      "id": "NFR4.3",
+      "status": "OK",
+      "target": "security-design.md > 读数校验（NFR4.3）"
+    },
+    {
+      "id": "NFR4.4",
+      "status": "OK",
+      "target": "security-design.md > 运行结束（NFR4.4）"
+    }
+  ]
+}

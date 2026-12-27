@@ -1,0 +1,112 @@
+{
+  "stage": "code-generation",
+  "unit": "u2-core",
+  "version": 1,
+  "writes": [
+    {
+      "path": ".github/workflows/core-service.yml"
+    },
+    {
+      "path": "Cargo.lock"
+    },
+    {
+      "path": "Cargo.toml"
+    },
+    {
+      "path": "contracts/README.md"
+    },
+    {
+      "path": "contracts/c1.json"
+    },
+    {
+      "path": "contracts/c2.json"
+    },
+    {
+      "path": "contracts/c3.json"
+    },
+    {
+      "path": "crates/core-service/Cargo.toml"
+    },
+    {
+      "path": "crates/core-service/README.md"
+    },
+    {
+      "path": "crates/core-service/examples/approve.rs"
+    },
+    {
+      "path": "crates/core-service/examples/common/mod.rs"
+    },
+    {
+      "path": "crates/core-service/examples/panel.rs"
+    },
+    {
+      "path": "crates/core-service/src/admin.rs"
+    },
+    {
+      "path": "crates/core-service/src/admin/tests.rs"
+    },
+    {
+      "path": "crates/core-service/src/audio.rs"
+    },
+    {
+      "path": "crates/core-service/src/audio/tests.rs"
+    },
+    {
+      "path": "crates/core-service/src/lib.rs"
+    },
+    {
+      "path": "crates/core-service/src/main.rs"
+    },
+    {
+      "path": "crates/core-service/src/model.rs"
+    },
+    {
+      "path": "crates/core-service/src/model/tests.rs"
+    },
+    {
+      "path": "crates/core-service/src/panel.rs"
+    },
+    {
+      "path": "crates/core-service/src/panel/tests.rs"
+    },
+    {
+      "path": "crates/core-service/src/platform/linux_audio.rs"
+    },
+    {
+      "path": "crates/core-service/src/platform/mac_audio.rs"
+    },
+    {
+      "path": "crates/core-service/src/platform/mod.rs"
+    },
+    {
+      "path": "crates/core-service/src/platform/windows_audio.rs"
+    },
+    {
+      "path": "crates/core-service/src/runtime.rs"
+    },
+    {
+      "path": "crates/core-service/src/session.rs"
+    },
+    {
+      "path": "crates/core-service/src/session/tests.rs"
+    },
+    {
+      "path": "crates/core-service/src/store.rs"
+    },
+    {
+      "path": "crates/core-service/src/store/tests.rs"
+    },
+    {
+      "path": "crates/core-service/src/supervisor.rs"
+    },
+    {
+      "path": "crates/core-service/src/trust.rs"
+    },
+    {
+      "path": "crates/core-service/src/trust/tests.rs"
+    },
+    {
+      "path": "crates/core-service/tests/core.rs"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "stage": "nfr-design",
+  "unit": "u2-core",
+  "upstream_ids": [
+    "NFR1.1",
+    "NFR1.2",
+    "NFR2.1",
+    "NFR5.1",
+    "NFR4.1",
+    "NFR4.2",
+    "NFR4.3",
+    "NFR4.4",
+    "NFR3.1",
+    "NFR3.2",
+    "NFR3.3",
+    "NFR3.4",
+    "NFR5.2",
+    "NFR5.3",
+    "NFR5.4",
+    "NFR5.5",
+    "NFR5.6",
+    "NFR5.7",
+    "NFR5.8",
+    "NFR5.9",
+    "NFR5.10"
+  ],
+  "coverage": [
+    {
+      "id": "NFR1.1",
+      "status": "OK",
+      "target": "performance-design.md · 按批次保留真实采样时间"
+    },
+    {
+      "id": "NFR1.2",
+      "status": "OK",
+      "target": "performance-design.md · 首帧时延及完整性双判定"
+    },
+    {
+      "id": "NFR2.1",
+      "status": "OK",
+      "target": "performance-design.md · 音量和静音逐请求读回核对"
+    },
+    {
+      "id": "NFR5.1",
+      "status": "OK",
+      "target": "performance-design.md · 按运行标识计启动耗时"
+    },
+    {
+      "id": "NFR4.1",
+      "status": "OK",
+      "target": "security-design.md · 标准流与 WSS 输入隔离"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "OK",
+      "target": "security-design.md · 单次邀请和指纹核验"
+    },
+    {
+      "id": "NFR4.3",
+      "status": "OK",
+      "target": "security-design.md · 配对版本校验与写前复查"
+    },
+    {
+      "id": "NFR4.4",
+      "status": "OK",
+      "target": "security-design.md · 诊断白名单和泄漏测试"
+    },
+    {
+      "id": "NFR3.1",
+      "status": "OK",
+      "target": "scalability-design.md · 九组独立测试"
+    },
+    {
+      "id": "NFR3.2",
+      "status": "OK",
+      "target": "scalability-design.md · 四台间歇暂停试验"
+    },
+    {
+      "id": "NFR3.3",
+      "status": "OK",
+      "target": "scalability-design.md · 授权隔离和重复恢复试验"
+    },
+    {
+      "id": "NFR3.4",
+      "status": "OK",
+      "target": "scalability-design.md · 会话独立合并与容量曲线"
+    },
+    {
+      "id": "NFR5.2",
+      "status": "OK",
+      "target": "reliability-design.md · 解绑未知时只查一次"
+    },
+    {
+      "id": "NFR5.3",
+      "status": "OK",
+      "target": "reliability-design.md · 授权超时关闭管理管道"
+    },
+    {
+      "id": "NFR5.4",
+      "status": "OK",
+      "target": "reliability-design.md · 失去父进程立即清理"
+    },
+    {
+      "id": "NFR5.5",
+      "status": "OK",
+      "target": "reliability-design.md · 故障源隔离与快照同步"
+    },
+    {
+      "id": "NFR5.6",
+      "status": "OK",
+      "target": "reliability-design.md · 心跳和原子接替"
+    },
+    {
+      "id": "NFR5.7",
+      "status": "OK",
+      "target": "reliability-design.md · 写入去重与结果核对"
+    },
+    {
+      "id": "NFR5.8",
+      "status": "OK",
+      "target": "observability-design.md · 主机与会话分层计数"
+    },
+    {
+      "id": "NFR5.9",
+      "status": "OK",
+      "target": "observability-design.md · 仅内存汇总与退出清理"
+    },
+    {
+      "id": "NFR5.10",
+      "status": "OK",
+      "target": "observability-design.md · 按事件标识串联跨端证据"
+    }
+  ]
+}

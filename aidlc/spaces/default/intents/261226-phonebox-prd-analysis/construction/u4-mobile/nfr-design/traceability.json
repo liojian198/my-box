@@ -1,0 +1,92 @@
+{
+  "stage": "nfr-design",
+  "unit": "u4-mobile",
+  "upstream_ids": [
+    "NFR3.1",
+    "NFR1.1",
+    "NFR1.2",
+    "NFR2.1",
+    "NFR3.2",
+    "NFR5.1",
+    "NFR5.2",
+    "NFR5.3",
+    "NFR6.1",
+    "NFR6.2",
+    "NFR4.1",
+    "NFR4.2",
+    "NFR4.3",
+    "NFR4.4"
+  ],
+  "coverage": [
+    {
+      "id": "NFR3.1",
+      "status": "OK",
+      "target": "performance-design.md NFR3.1 九组分测"
+    },
+    {
+      "id": "NFR1.1",
+      "status": "OK",
+      "target": "performance-design.md NFR1.1 500 ms 节拍与首次呈现"
+    },
+    {
+      "id": "NFR1.2",
+      "status": "OK",
+      "target": "performance-design.md NFR1.2 批次帧对账"
+    },
+    {
+      "id": "NFR2.1",
+      "status": "OK",
+      "target": "performance-design.md NFR2.1 请求读回与可见结果行"
+    },
+    {
+      "id": "NFR3.2",
+      "status": "OK",
+      "target": "performance-design.md NFR3.2 双面板隔离"
+    },
+    {
+      "id": "NFR5.1",
+      "status": "OK",
+      "target": "performance-design.md NFR5.1 前台恢复统计"
+    },
+    {
+      "id": "NFR5.2",
+      "status": "OK",
+      "target": "performance-design.md NFR5.2 快照期限与退避"
+    },
+    {
+      "id": "NFR5.3",
+      "status": "OK",
+      "target": "performance-design.md NFR5.3 超时与脱敏取证"
+    },
+    {
+      "id": "NFR6.1",
+      "status": "OK",
+      "target": "performance-design.md NFR6.1 字号与旋转"
+    },
+    {
+      "id": "NFR6.2",
+      "status": "OK",
+      "target": "performance-design.md NFR6.2 状态播报与常亮"
+    },
+    {
+      "id": "NFR4.1",
+      "status": "OK",
+      "target": "security-design.md NFR4.1 证书指纹与配对"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "OK",
+      "target": "security-design.md NFR4.2 凭据分步提交"
+    },
+    {
+      "id": "NFR4.3",
+      "status": "OK",
+      "target": "security-design.md NFR4.3 授权重验与输入验证"
+    },
+    {
+      "id": "NFR4.4",
+      "status": "OK",
+      "target": "security-design.md NFR4.4 回调隔离与解绑"
+    }
+  ]
+}

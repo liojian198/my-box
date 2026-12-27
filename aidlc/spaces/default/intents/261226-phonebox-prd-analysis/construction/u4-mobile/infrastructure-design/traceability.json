@@ -1,0 +1,92 @@
+{
+  "stage": "infrastructure-design",
+  "unit": "u4-mobile",
+  "upstream_ids": [
+    "NFR3.1",
+    "NFR1.1",
+    "NFR1.2",
+    "NFR2.1",
+    "NFR5.3",
+    "NFR5.2",
+    "NFR5.1",
+    "NFR3.2",
+    "NFR6.1",
+    "NFR6.2",
+    "NFR4.1",
+    "NFR4.2",
+    "NFR4.4",
+    "NFR4.3"
+  ],
+  "coverage": [
+    {
+      "id": "NFR3.1",
+      "status": "OK",
+      "target": "monitoring-design.md#SLIs / SLOs NFR3.1"
+    },
+    {
+      "id": "NFR1.1",
+      "status": "OK",
+      "target": "monitoring-design.md#Metrics & KPIs NFR1.1"
+    },
+    {
+      "id": "NFR1.2",
+      "status": "OK",
+      "target": "monitoring-design.md#Metrics & KPIs NFR1.2"
+    },
+    {
+      "id": "NFR2.1",
+      "status": "OK",
+      "target": "monitoring-design.md#Metrics & KPIs NFR2.1"
+    },
+    {
+      "id": "NFR5.3",
+      "status": "OK",
+      "target": "monitoring-design.md#Logs & Tracing NFR5.3"
+    },
+    {
+      "id": "NFR5.2",
+      "status": "OK",
+      "target": "monitoring-design.md#SLIs / SLOs NFR5.2"
+    },
+    {
+      "id": "NFR5.1",
+      "status": "OK",
+      "target": "monitoring-design.md#SLIs / SLOs NFR5.1"
+    },
+    {
+      "id": "NFR3.2",
+      "status": "OK",
+      "target": "monitoring-design.md#Metrics & KPIs NFR3.2"
+    },
+    {
+      "id": "NFR6.1",
+      "status": "OK",
+      "target": "monitoring-design.md#Metrics & KPIs NFR6.1"
+    },
+    {
+      "id": "NFR6.2",
+      "status": "OK",
+      "target": "monitoring-design.md#Metrics & KPIs NFR6.2"
+    },
+    {
+      "id": "NFR4.1",
+      "status": "OK",
+      "target": "infrastructure-specification.md#Infrastructure Services NFR4.1"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "OK",
+      "target": "infrastructure-specification.md#Infrastructure Services NFR4.2"
+    },
+    {
+      "id": "NFR4.4",
+      "status": "OK",
+      "target": "infrastructure-specification.md#Infrastructure Services NFR4.4"
+    },
+    {
+      "id": "NFR4.3",
+      "status": "OK",
+      "target": "infrastructure-specification.md#Infrastructure Services NFR4.3"
+    }
+  ]
+}

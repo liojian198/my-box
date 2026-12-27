@@ -1,0 +1,8 @@
+[
+ {"runId":"r","event":"ready","address":"192.168.1.8:44001","addresses":["192.168.1.8:44001"],"features":["inviteAddress","certificateFingerprint","inviteInvalidated"]},
+ {"runId":"r","requestId":"q1","op":"invite","address":"192.168.1.8:44001"},
+ {"runId":"r","event":"reply","requestId":"q1","result":{"kind":"invite","invite":{"inviteId":"i","address":"192.168.1.8:44001","hostIdentity":"h","code":"example","fingerprint":"0000000000000000000000000000000000000000000000000000000000000000","expiresAt":120000}}},
+ {"runId":"r","event":"inviteInvalidated","inviteId":"i"},
+ {"runId":"r","requestId":"q2","op":"grant","pairingId":"p","expectedRevision":0,"grant":{"volume":true,"mute":false}},
+ {"runId":"r","event":"reply","requestId":"q2","result":{"kind":"error","code":"conflict"}}
+]

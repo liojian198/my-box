@@ -1,0 +1,66 @@
+name: U2 core service
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            ext: ".exe"
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            ext: ""
+          - os: macos-latest
+            target: aarch64-apple-darwin
+            ext: ""
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    env:
+      RUSTUP_TOOLCHAIN: "1.101.0"
+      RUST_TARGET: ${{ matrix.target }}
+      CORE_FILE: phonebox-core${{ matrix.ext }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install 1.101.0 --profile minimal --component rustfmt,clippy,llvm-tools-preview
+      - shell: bash
+        run: rustc -vV | grep -Fx "host: $RUST_TARGET"
+      - run: cargo fmt --package phonebox-core --check
+      - run: cargo clippy --locked --package phonebox-core --all-targets -- -D warnings
+      - run: cargo test --locked --package phonebox-core --all-targets
+      - run: cargo install cargo-llvm-cov --version 0.9.4 --locked
+      - run: cargo llvm-cov --locked --package phonebox-core --lib --tests --fail-under-lines 80
+      - run: cargo build --locked --release --package phonebox-core --bin phonebox-core
+      - name: 为桌面同包构建记录来源和摘要
+        shell: pwsh
+        run: |
+          $file = "target/release/$env:CORE_FILE"
+          $metadata = @{
+            commit = $env:GITHUB_SHA
+            target = $env:RUST_TARGET
+            run = $env:GITHUB_RUN_ID
+            attempt = $env:GITHUB_RUN_ATTEMPT
+            binary = $env:CORE_FILE
+            sha256 = (Get-FileHash -Algorithm SHA256 $file).Hash.ToLowerInvariant()
+            lock = (Get-FileHash -Algorithm SHA256 Cargo.lock).Hash.ToLowerInvariant()
+          }
+          $metadata | ConvertTo-Json | Set-Content -Encoding utf8 target/release/core-manifest.json
+      - if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: core-${{ matrix.target }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            target/release/${{ env.CORE_FILE }}
+            target/release/core-manifest.json
+          retention-days: 14
+          if-no-files-found: error

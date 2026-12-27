@@ -1,0 +1,61 @@
+{
+  "stage": "code-generation",
+  "unit": "u1-metrics",
+  "version": 1,
+  "writes": [
+    {
+      "path": ".github/workflows/metrics.yml"
+    },
+    {
+      "path": "Cargo.lock"
+    },
+    {
+      "path": "Cargo.toml"
+    },
+    {
+      "path": "crates/metrics/Cargo.toml"
+    },
+    {
+      "path": "crates/metrics/examples/sample.rs"
+    },
+    {
+      "path": "crates/metrics/src/calculate.rs"
+    },
+    {
+      "path": "crates/metrics/src/calculate/tests.rs"
+    },
+    {
+      "path": "crates/metrics/src/collector.rs"
+    },
+    {
+      "path": "crates/metrics/src/collector/tests.rs"
+    },
+    {
+      "path": "crates/metrics/src/lib.rs"
+    },
+    {
+      "path": "crates/metrics/src/model.rs"
+    },
+    {
+      "path": "crates/metrics/src/model/tests.rs"
+    },
+    {
+      "path": "crates/metrics/src/platform/linux.rs"
+    },
+    {
+      "path": "crates/metrics/src/platform/macos.rs"
+    },
+    {
+      "path": "crates/metrics/src/platform/mod.rs"
+    },
+    {
+      "path": "crates/metrics/src/platform/tests.rs"
+    },
+    {
+      "path": "crates/metrics/src/platform/windows.rs"
+    },
+    {
+      "path": "crates/metrics/tests/c1.rs"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "stage": "nfr-design",
+  "unit": "u3-desktop",
+  "upstream_ids": [
+    "NFR3.1",
+    "NFR3.2",
+    "NFR5.1",
+    "NFR6.1",
+    "NFR5.2",
+    "NFR4.1",
+    "NFR4.2",
+    "NFR4.3",
+    "NFR5.3",
+    "NFR4.4",
+    "NFR3.3",
+    "NFR4.5",
+    "NFR6.2"
+  ],
+  "coverage": [
+    {
+      "id": "NFR3.1",
+      "status": "OK",
+      "target": "performance-design.md NFR3.1 启动计时及超时清理"
+    },
+    {
+      "id": "NFR3.2",
+      "status": "OK",
+      "target": "performance-design.md NFR3.2 正常关闭与退出验证"
+    },
+    {
+      "id": "NFR5.1",
+      "status": "OK",
+      "target": "performance-design.md NFR5.1 单实例及两轮恢复"
+    },
+    {
+      "id": "NFR6.1",
+      "status": "OK",
+      "target": "performance-design.md NFR6.1 键盘和字号验证"
+    },
+    {
+      "id": "NFR5.2",
+      "status": "OK",
+      "target": "performance-design.md NFR5.2 脱敏运行与会话证据"
+    },
+    {
+      "id": "NFR4.1",
+      "status": "OK",
+      "target": "security-design.md NFR4.1 固定路径与输入校验"
+    },
+    {
+      "id": "NFR4.2",
+      "status": "OK",
+      "target": "security-design.md NFR4.2 地址指纹绑定和失效推送"
+    },
+    {
+      "id": "NFR4.3",
+      "status": "OK",
+      "target": "security-design.md NFR4.3 设备权限版本与隔离"
+    },
+    {
+      "id": "NFR5.3",
+      "status": "OK",
+      "target": "security-design.md NFR5.3 授权断管和解绑查询"
+    },
+    {
+      "id": "NFR4.4",
+      "status": "OK",
+      "target": "security-design.md NFR4.4 日志与界面脱敏"
+    },
+    {
+      "id": "NFR3.3",
+      "status": "OK",
+      "target": "logical-components.md NFR3.3 跨平台随包监督"
+    },
+    {
+      "id": "NFR4.5",
+      "status": "OK",
+      "target": "security-design.md NFR4.5 逐行协议分流与关联"
+    },
+    {
+      "id": "NFR6.2",
+      "status": "OK",
+      "target": "performance-design.md NFR6.2 可滚动布局与焦点"
+    }
+  ]
+}

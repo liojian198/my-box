@@ -1,0 +1,10 @@
+[
+ {"type":"hello","major":1,"minor":0,"features":[],"panelIdentity":"demo","mode":"pair","code":"example"},
+ {"type":"reject","code":"revoked"},
+ {"type":"control","sessionId":"s","commandSeq":1,"requestId":"s/1","grantRevision":1,"outputId":"o","action":"volume","value":30},
+ {"type":"result","sessionId":"s","requestId":"s/1","status":"ok","output":{"outputId":"o","actualVolume":30,"muted":false,"revision":2,"writable":true}},
+ {"type":"result","sessionId":"s","requestId":"s/2","status":"denied"},
+ {"type":"result","sessionId":"s","requestId":"s/3","status":"timeout"},
+ {"type":"result","sessionId":"s","requestId":"s/4","status":"expired"},
+ {"type":"result","sessionId":"s","requestId":"s/5","status":"conflict"}
+]
